@@ -124,3 +124,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-06T10:05,google-deepmind/formal-papers,677,61,Lean,2026-12-04,Open collection of machine-checked mathematical and computer science formalizations in Lean 4
 2026-12-06T10:05,3kh0/portal-2,644,297,C++,2026-11-30,"The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine."
 2026-12-06T10:05,xikhar/pixelcore,642,60,JavaScript,2026-12-04,An Agent Skill for making pixel art games and animations
+2026-12-06T15:00,wrong-nebula/forma,11046,884,Rust,2026-12-02,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+2026-12-06T15:00,gamingwithhomie/larp,5173,932,HLSL,2026-12-05,"larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+2026-12-06T15:00,mxhm11cr/WSM,4328,274,C++,2026-12-02,"Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+2026-12-06T15:00,openai/mcpfs,2462,131,Rust,2026-12-01,MCP Filesystem Tools
+2026-12-06T15:00,luka0x12/Lyra,1707,191,Python,2026-12-02,"A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
+2026-12-06T15:00,okimesem1983/blender-ai-mcp-addon,1577,4,,2026-12-04,"AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti"
+2026-12-06T15:00,ibelick/skills,1568,57,Markdown,2026-11-30,Making things with agents.
+2026-12-06T15:00,paipiange/uncensored-nsfw-ai-zh,1289,264,HTML,2026-12-01,无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
+2026-12-06T15:00,Futureppo/fuck_baidunetdisk,1269,326,Go,2026-11-30,去你妈的限速，百度网盘不限速下载！
+2026-12-06T15:00,EchoStretch/kstuff-ng,1210,44,C,2026-11-30,
+2026-12-06T15:00,seeARMS/keystone,1175,131,Python,2026-12-01,"A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
+2026-12-06T15:00,Wangdev0/ebti,1151,129,TypeScript,2026-11-30,"Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute."
+2026-12-06T15:00,MiniMax-AI/MiniMax-M4,1098,47,,2026-12-03,
+2026-12-06T15:00,NebuSec/ArtexPot,1004,287,Python,2026-11-30,Honeypots that hack the hacking agent back
+2026-12-06T15:00,RX-003/g1-multiline-research,958,425,Python,2026-12-03,Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单
+2026-12-06T15:00,antfu/img-auto-parallax,927,39,TypeScript,2026-11-30,"An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device."
+2026-12-06T15:00,LumineResearch/Lumine2,872,96,Python,2026-11-30,
+2026-12-06T15:00,finiteloop/truss,856,58,Rust,2026-11-30,Truss is a programming language designed for agent-written software
+2026-12-06T15:00,google-deepmind/formal-papers,791,74,Lean,2026-12-04,Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+2026-12-06T15:00,xikhar/pixelcore,764,69,JavaScript,2026-12-04,An Agent Skill for making pixel art games and animations
+2026-12-06T15:00,sarvarbekabdupattoyev/dictator-win,755,5,Python,2026-12-03,"Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
+2026-12-06T15:00,DimitriFourny/vibeOS,731,79,Rust,2026-12-04,"From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
+2026-12-06T15:00,3kh0/portal-2,650,300,C++,2026-11-30,"The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine."
+2026-12-06T15:00,VRonGitHub/RustCord,628,74,Rust,2026-12-02,"Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."
+2026-12-06T15:00,huladabang/luci-theme-maofan,519,51,JavaScript,2026-12-02,MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘
