@@ -224,3 +224,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-07T21:02,vercel-labs/tui,618,28,TypeScript,2026-12-05,"Fast terminal apps in TypeScript, compiled to native"
 2026-12-07T21:02,l0K1ngg/how-to-train-your-gpt-zh,565,46,Jupyter Notebook,2026-12-01,How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释
 2026-12-07T21:02,sidharthrajaram/walle,533,53,Swift,2026-12-01,"Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension."
+2026-12-08T10:00,wrong-nebula/sculta,13557,1107,Rust,2026-12-02,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+2026-12-08T10:00,larpcity/larp,11035,1865,HLSL,2026-12-05,"larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+2026-12-08T10:00,mxhm11cr/WSM,5553,353,C++,2026-12-02,"Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+2026-12-08T10:00,HKUDS/Game-Anything,3349,346,JavaScript,2026-12-06,Game-Anything: Play Games. Learn Anything
+2026-12-08T10:00,MiniMax-AI/MFlashKV,2210,184,C++,2026-12-05,
+2026-12-08T10:00,luka0x12/Lyra,1859,224,Python,2026-12-02,"A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
+2026-12-08T10:00,xikhar/pixelcore,1828,158,JavaScript,2026-12-04,An Agent Skill for making pixel art games and animations
+2026-12-08T10:00,google-deepmind/formal-papers,1372,160,Lean,2026-12-04,Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+2026-12-08T10:00,MiniMax-AI/MiniMax-M4,1220,56,,2026-12-03,
+2026-12-08T10:00,atomsprout/vphone-windows,1215,128,PowerShell,2026-12-06,"Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+2026-12-08T10:00,RX-003/g1-multiline-research,1164,470,Python,2026-12-03,Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单
+2026-12-08T10:00,datawhalechina/how-agentic,1143,108,Python,2026-12-04,📚 《从零开始设计智能体》
+2026-12-08T10:00,sai2fast/zword,963,108,Rust,2026-12-07,The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+2026-12-08T10:00,EL4CTEO/rust-blender-mcp,933,67,Rust,2026-12-03,"Blender MCP, in Rust. 20x faster tool calls."
+2026-12-08T10:00,DimitriFourny/vibeOS,890,104,Rust,2026-12-04,"From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
+2026-12-08T10:00,nvdriver/nvdriver-windows,852,44,Rust,2026-12-03,"The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver"
+2026-12-08T10:00,sarvarbekabdupattoyev/dictator-win,818,5,Python,2026-12-03,"Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph."
+2026-12-08T10:00,BilibiliSponsorBlock/plugin,753,49,TypeScript,2026-12-05,小电视空降助手（Re 复活版？）
+2026-12-08T10:00,liebridunin1973/meshmuse,742,10,,2026-12-07,"AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+2026-12-08T10:00,shengshu-ai/Vidu-S3,717,102,Python,2026-12-07,"The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
+2026-12-08T10:00,huladabang/luci-theme-maofan,716,70,JavaScript,2026-12-02,MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘
+2026-12-08T10:00,VRonGitHub/RustCord,715,85,Rust,2026-12-02,"Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."
+2026-12-08T10:00,aporiafox/AI-Xue,660,73,Typst,2026-12-04,《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）
+2026-12-08T10:00,vercel-labs/tui,652,31,TypeScript,2026-12-05,"Fast terminal apps in TypeScript, compiled to native"
+2026-12-08T10:00,QwinkleTee/fastsh,633,32,Rust,2026-12-06,"Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
