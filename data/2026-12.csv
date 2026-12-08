@@ -199,3 +199,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-07T10:12,vercel-labs/tui,581,28,TypeScript,2026-12-05,"Fast terminal apps in TypeScript, compiled to native"
 2026-12-07T10:12,l0K1ngg/how-to-train-your-gpt-zh,540,46,Jupyter Notebook,2026-12-01,How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释
 2026-12-07T10:12,EL4CTEO/rust-blender-mcp,521,32,Rust,2026-12-03,"Blender MCP, in Rust. 20x faster tool calls."
+2026-12-07T21:02,wrong-nebula/sculta,12811,1030,Rust,2026-12-02,"A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+2026-12-07T21:02,larpcity/larp,9451,1665,HLSL,2026-12-05,"larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+2026-12-07T21:02,mxhm11cr/WSM,5119,328,C++,2026-12-02,"Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
+2026-12-07T21:02,openai/mcpfs,3001,164,Rust,2026-12-01,MCP Filesystem Tools
+2026-12-07T21:02,HKUDS/Game-Anything,2481,240,JavaScript,2026-12-06,Game-Anything: Play Games. Learn Anything
+2026-12-07T21:02,luka0x12/Lyra,1822,213,Python,2026-12-02,"A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline."
+2026-12-07T21:02,MiniMax-AI/MFlashKV,1616,134,C++,2026-12-05,
+2026-12-07T21:02,xikhar/pixelcore,1501,130,JavaScript,2026-12-04,An Agent Skill for making pixel art games and animations
+2026-12-07T21:02,paipiange/uncensored-nsfw-ai-zh,1355,275,HTML,2026-12-01,无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
+2026-12-07T21:02,seeARMS/keystone,1328,145,Python,2026-12-01,"A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models."
+2026-12-07T21:02,google-deepmind/formal-papers,1285,149,Lean,2026-12-04,Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+2026-12-07T21:02,MiniMax-AI/MiniMax-M4,1186,54,,2026-12-03,
+2026-12-07T21:02,RX-003/g1-multiline-research,1092,459,Python,2026-12-03,Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单
+2026-12-07T21:02,atomsprout/vphone-windows,963,94,PowerShell,2026-12-06,"Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+2026-12-07T21:02,DimitriFourny/vibeOS,868,101,Rust,2026-12-04,"From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
+2026-12-07T21:02,datawhalechina/how-agentic,828,61,Python,2026-12-04,📚 《从零开始设计智能体》
+2026-12-07T21:02,sarvarbekabdupattoyev/dictator-win,819,5,Python,2026-12-03,"Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph."
+2026-12-07T21:02,EL4CTEO/rust-blender-mcp,766,46,Rust,2026-12-03,"Blender MCP, in Rust. 20x faster tool calls."
+2026-12-07T21:02,nvdriver/nvdriver-windows,741,41,Rust,2026-12-03,"The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver"
+2026-12-07T21:02,VRonGitHub/RustCord,694,84,Rust,2026-12-02,"Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."
+2026-12-07T21:02,huladabang/luci-theme-maofan,652,64,JavaScript,2026-12-02,MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘
+2026-12-07T21:02,BilibiliSponsorBlock/plugin,643,44,TypeScript,2026-12-05,小电视空降助手（Re 复活版？）
+2026-12-07T21:02,vercel-labs/tui,618,28,TypeScript,2026-12-05,"Fast terminal apps in TypeScript, compiled to native"
+2026-12-07T21:02,l0K1ngg/how-to-train-your-gpt-zh,565,46,Jupyter Notebook,2026-12-01,How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释
+2026-12-07T21:02,sidharthrajaram/walle,533,53,Swift,2026-12-01,"Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension."
