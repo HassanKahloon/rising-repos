@@ -299,3 +299,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-08T21:01,BilibiliSponsorBlock/plugin,783,52,TypeScript,2026-12-05,小电视空降助手（Re 复活版？）
 2026-12-08T21:01,VRonGitHub/RustCord,729,90,Rust,2026-12-02,"Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine."
 2026-12-08T21:01,huladabang/luci-theme-maofan,722,70,JavaScript,2026-12-02,MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘
+2026-12-09T10:07,larpcity/larp,13474,2162,HLSL,2026-12-05,"larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets."
+2026-12-09T10:07,HKUDS/Game-Anything,4210,421,JavaScript,2026-12-06,Game-Anything: Play Games. Learn Anything
+2026-12-09T10:07,RitOnchain/awesome-claude-trading,2801,400,Python,2026-12-08,Curated list of awesome Claude trading resources.
+2026-12-09T10:07,MiniMax-AI/MFlashKV,2578,240,C++,2026-12-05,
+2026-12-09T10:07,xikhar/pixelcore,2194,185,JavaScript,2026-12-04,An Agent Skill for making pixel art games and animations
+2026-12-09T10:07,sai2fast/zword,1696,204,Rust,2026-12-07,The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+2026-12-09T10:07,atomsprout/vphone-windows,1481,153,PowerShell,2026-12-06,"Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+2026-12-09T10:07,google-deepmind/formal-papers,1437,167,Lean,2026-12-04,Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+2026-12-09T10:07,datawhalechina/how-agentic,1322,125,Python,2026-12-04,📚 《从零开始设计智能体》
+2026-12-09T10:07,QwinkleTee/fastsh,1286,80,Rust,2026-12-06,"Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+2026-12-09T10:07,Covex-Code/covex-neuron,1260,651,Python,2026-12-05,
+2026-12-09T10:07,MiniMax-AI/MiniMax-M4,1255,56,,2026-12-03,
+2026-12-09T10:07,RX-003/g1-multiline-research,1238,485,Python,2026-12-03,Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单
+2026-12-09T10:07,liebridunin1973/meshmuse,1231,15,,2026-12-07,"AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+2026-12-09T10:07,EL4CTEO/rust-blender-mcp,1109,85,Rust,2026-12-03,"Blender MCP, in Rust. 20x faster tool calls."
+2026-12-09T10:07,shengshu-ai/Vidu-S3,1074,154,Python,2026-12-07,"The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
+2026-12-09T10:07,nvdriver/nvdriver-windows,1027,53,Rust,2026-12-03,"The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver"
+2026-12-09T10:07,DimitriFourny/vibeOS,948,113,Rust,2026-12-04,"From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
+2026-12-09T10:07,BilibiliSponsorBlock/plugin,873,58,TypeScript,2026-12-05,小电视空降助手（Re 复活版？）
+2026-12-09T10:07,sarvarbekabdupattoyev/dictator-win,820,6,Python,2026-12-03,"Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph."
+2026-12-09T10:07,Aditya1404Sal/wasmdroid,820,84,JavaScript,2026-12-06,"📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs."
+2026-12-09T10:07,bunnymarcus/nano-banana-3-api,800,132,Python,2026-12-08,"🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K."
+2026-12-09T10:07,aporiafox/AI-Xue,771,91,Typst,2026-12-04,"Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst t"
+2026-12-09T10:07,onuncapca1973/patchmind-free-api-for-blender,713,7,,2026-12-07,"Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed."
+2026-12-09T10:07,vercel-labs/tui,707,31,TypeScript,2026-12-05,"Fast terminal apps in TypeScript, compiled to native"
