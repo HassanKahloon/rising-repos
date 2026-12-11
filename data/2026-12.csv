@@ -474,3 +474,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-11T10:02,maobao-ai/banana3-25d-parallax,807,68,Python,2026-12-09,"Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
 2026-12-11T10:02,bunnymarcus/nano-banana-3-api,804,133,Python,2026-12-08,"🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K."
 2026-12-11T10:02,vercel-labs/tui,800,32,TypeScript,2026-12-05,"Fast terminal apps in TypeScript, compiled to native"
+2026-12-11T15:00,larpcity/larp,16023,2542,HLSL,2026-12-05,LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
+2026-12-11T15:00,tiann/iDroid,7780,830,C++,2026-12-09,Open an app. You're in iOS.
+2026-12-11T15:00,HKUDS/Game-Anything,6194,576,JavaScript,2026-12-06,Game-Anything: Play Games. Learn Anything
+2026-12-11T15:00,51bodila/all-uncensored-ai,4670,461,Python,2026-12-10,"Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+2026-12-11T15:00,RitOnchain/awesome-claude-trading,4336,645,Python,2026-12-08,Curated list of awesome Claude trading resources.
+2026-12-11T15:00,51bodila/quant-trading-math,3380,765,Python,2026-12-09,"The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+2026-12-11T15:00,Covex-Code/covex-neuron,3372,1748,Python,2026-12-05,"Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
+2026-12-11T15:00,skuza-oss/vodka,3157,288,HLSL,2026-12-06,VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+2026-12-11T15:00,MiniMax-AI/MFlashKV,2985,303,C++,2026-12-05,
+2026-12-11T15:00,Misakago/langcore-live2d-studio,2578,275,TypeScript,2026-12-09,"Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+2026-12-11T15:00,QwenLM/Qwen-SVG,2527,87,,2026-12-08,
+2026-12-11T15:00,sai2fast/zword,2486,296,Rust,2026-12-07,The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+2026-12-11T15:00,QwinkleTee/fastsh,1979,122,Rust,2026-12-06,"Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+2026-12-11T15:00,atomsprout/vphone-windows,1971,222,Swift,2026-12-06,"Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+2026-12-11T15:00,anshpay/simbox,1807,148,Python,2026-12-08,"Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+2026-12-11T15:00,RitOnchain/awesome-free-ai-apis,1799,239,Python,2026-12-10,"Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+2026-12-11T15:00,anomalyco/tear,1439,35,TypeScript,2026-12-10,Deterministic simulation and model-based testing. Verify your code.
+2026-12-11T15:00,liebridunin1973/meshmuse,1434,21,,2026-12-07,"AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+2026-12-11T15:00,shengshu-ai/Vidu-S3,1406,187,Python,2026-12-07,"The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
+2026-12-11T15:00,facebookresearch/universal-brain,1352,167,Jupyter Notebook,2026-12-09,"Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS"
+2026-12-11T15:00,Aditya1404Sal/wasmdroid,1325,148,JavaScript,2026-12-06,"📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs."
+2026-12-11T15:00,BilibiliSponsorBlock/plugin,1293,76,TypeScript,2026-12-05,我将如闪电般空降！
+2026-12-11T15:00,maobao-ai/banana3-25d-parallax,869,75,Python,2026-12-09,"Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
+2026-12-11T15:00,erkamyaman/sleepytoken,849,79,Rust,2026-12-08,"Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+2026-12-11T15:00,vercel-labs/tui,807,32,TypeScript,2026-12-05,"Fast terminal apps in TypeScript, compiled to native"
