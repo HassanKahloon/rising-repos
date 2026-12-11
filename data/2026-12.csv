@@ -424,3 +424,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-10T15:03,NVlabs/nanolize,839,48,Python,2026-12-04,"Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD"
 2026-12-10T15:03,aporiafox/AI-Xue,810,100,Typst,2026-12-04,"Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst t"
 2026-12-10T15:03,bunnymarcus/nano-banana-3-api,803,133,Python,2026-12-08,"🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K."
+2026-12-10T21:05,larpcity/larp,15640,2497,HLSL,2026-12-05,LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp
+2026-12-10T21:05,HKUDS/Game-Anything,5837,538,JavaScript,2026-12-06,Game-Anything: Play Games. Learn Anything
+2026-12-10T21:05,tiann/iDroid,5034,613,C++,2026-12-09,Open an app. You're in iOS.
+2026-12-10T21:05,RitOnchain/awesome-claude-trading,4208,625,Python,2026-12-08,Curated list of awesome Claude trading resources.
+2026-12-10T21:05,51bodila/quant-trading-math,3045,697,Python,2026-12-09,"The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+2026-12-10T21:05,Covex-Code/covex-neuron,2922,1477,Python,2026-12-05,"Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM."
+2026-12-10T21:05,MiniMax-AI/MFlashKV,2876,286,C++,2026-12-05,
+2026-12-10T21:05,xikhar/pixelcore,2400,198,JavaScript,2026-12-04,An Agent Skill for making pixel art games and animations
+2026-12-10T21:05,sai2fast/zword,2196,269,Rust,2026-12-07,The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+2026-12-10T21:05,QwinkleTee/fastsh,1879,113,Rust,2026-12-06,"Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+2026-12-10T21:05,atomsprout/vphone-windows,1794,182,Swift,2026-12-06,"Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+2026-12-10T21:05,Misakago/langcore-live2d-studio,1745,159,TypeScript,2026-12-09,"Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+2026-12-10T21:05,QwenLM/Qwen-SVG,1523,49,,2026-12-08,
+2026-12-10T21:05,google-deepmind/formal-papers,1515,178,Lean,2026-12-04,Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+2026-12-10T21:05,datawhalechina/how-agentic,1496,142,Python,2026-12-04,📚 《从零开始设计智能体》
+2026-12-10T21:05,liebridunin1973/meshmuse,1429,21,,2026-12-07,"AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+2026-12-10T21:05,51bodila/all-uncensored-ai,1409,129,Python,2026-12-10,"Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+2026-12-10T21:05,skuza-oss/vodka,1287,73,HLSL,2026-12-06,VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+2026-12-10T21:05,shengshu-ai/Vidu-S3,1245,171,Python,2026-12-07,"The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
+2026-12-10T21:05,Aditya1404Sal/wasmdroid,1170,128,JavaScript,2026-12-06,"📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs."
+2026-12-10T21:05,BilibiliSponsorBlock/plugin,1144,69,TypeScript,2026-12-05,小电视空降助手（Re 复活版？）
+2026-12-10T21:05,facebookresearch/universal-brain,1112,128,Jupyter Notebook,2026-12-09,"Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS"
+2026-12-10T21:05,DimitriFourny/vibeOS,993,121,Rust,2026-12-04,"From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel."
+2026-12-10T21:05,NVlabs/nanolize,875,50,Python,2026-12-04,"Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD"
+2026-12-10T21:05,aporiafox/AI-Xue,812,100,Typst,2026-12-04,"Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst t"
