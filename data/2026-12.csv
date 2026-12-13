@@ -524,3 +524,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-12T04:11,bunnymarcus/nano-banana-3-api,803,133,Python,2026-12-08,"🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K."
 2026-12-12T04:11,DominikScholz/walzer,731,61,TypeScript,2026-12-07,"The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed."
 2026-12-12T04:11,onuncapca1973/patchmind-free-api-for-blender,715,8,,2026-12-07,"Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed."
+2026-12-12T21:00,tiann/iDroid,10154,1084,C++,2026-12-09,Open an app. You're in iOS.
+2026-12-12T21:00,HKUDS/Game-Anything,6537,617,JavaScript,2026-12-06,Game-Anything: Play Games. Learn Anything
+2026-12-12T21:00,skuza-oss/vodka,5949,603,HLSL,2026-12-06,VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+2026-12-12T21:00,51bodila/all-uncensored-ai,5812,598,Python,2026-12-10,"Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+2026-12-12T21:00,RitOnchain/awesome-claude-trading,4442,657,Python,2026-12-08,Curated list of awesome Claude trading resources.
+2026-12-12T21:00,51bodila/quant-trading-math,3667,821,Python,2026-12-09,"The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+2026-12-12T21:00,QwenLM/Qwen-SVG,2945,118,,2026-12-08,
+2026-12-12T21:00,Misakago/langcore-live2d-studio,2909,330,TypeScript,2026-12-09,"Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+2026-12-12T21:00,anshpay/simbox,2872,270,Python,2026-12-08,"Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+2026-12-12T21:00,sai2fast/zword,2682,334,Rust,2026-12-07,The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+2026-12-12T21:00,RitOnchain/awesome-free-ai-apis,2552,302,Python,2026-12-10,"Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+2026-12-12T21:00,atomsprout/vphone-windows,2074,237,Swift,2026-12-06,"Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan."
+2026-12-12T21:00,QwinkleTee/fastsh,2056,132,Rust,2026-12-06,"Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe"
+2026-12-12T21:00,anomalyco/tear,1667,45,TypeScript,2026-12-10,Deterministic simulation and model-based testing. Verify your code.
+2026-12-12T21:00,shengshu-ai/Vidu-S3,1514,195,Python,2026-12-07,"The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming."
+2026-12-12T21:00,facebookresearch/universal-brain,1483,195,Jupyter Notebook,2026-12-09,"Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS"
+2026-12-12T21:00,Aditya1404Sal/wasmdroid,1466,160,JavaScript,2026-12-06,"📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs."
+2026-12-12T21:00,liebridunin1973/meshmuse,1438,22,,2026-12-07,"AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
+2026-12-12T21:00,MeshInfiltratorGuide/Lossless-Scaling-2026,1355,0,HTML,2026-12-12,"Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+2026-12-12T21:00,ACE-Music/ACE-Music-V1-Flash,1297,100,Python,2026-12-11,"ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
+2026-12-12T21:00,anomalyco/blood,1129,13,,2026-12-12,"A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
+2026-12-12T21:00,warpdotdev/open-factory-spec,1079,72,,2026-12-09,"Open Factory Spec is an open, declarative specification for building software factories."
+2026-12-12T21:00,erkamyaman/sleepytoken,1073,103,Rust,2026-12-08,"Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+2026-12-12T21:00,maobao-ai/banana3-25d-parallax,1015,104,Python,2026-12-09,"Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
+2026-12-12T21:00,51bodila/awesome-chatgpt-trading,871,91,Python,2026-12-11,"Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v"
