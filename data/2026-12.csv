@@ -649,3 +649,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-14T10:08,Jaksenc/icon-design,774,45,Python,2026-12-09,"One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
 2026-12-14T10:08,hejingzhouai/geminidock,758,100,Python,2026-12-12,GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
 2026-12-14T10:08,weightspacelabs/theta,753,84,Python,2026-12-08,Theta - a foundation model of neural networks
+2026-12-14T15:03,tiann/iDroid,12868,1396,C++,2026-12-09,Open an app. You're in iOS.
+2026-12-14T15:03,51bodila/all-uncensored-ai,6613,676,Python,2026-12-10,"Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+2026-12-14T15:03,RitOnchain/awesome-claude-trading,4575,678,Python,2026-12-08,Curated list of awesome Claude trading resources.
+2026-12-14T15:03,51bodila/quant-trading-math,3884,862,Python,2026-12-09,"The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included."
+2026-12-14T15:03,anshpay/simbox,3329,306,Python,2026-12-08,"Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM."
+2026-12-14T15:03,Misakago/langcore-live2d-studio,3294,378,TypeScript,2026-12-09,LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台
+2026-12-14T15:03,QwenLM/Qwen-SVG,3232,136,,2026-12-08,
+2026-12-14T15:03,RitOnchain/awesome-free-ai-apis,2833,343,Python,2026-12-10,"Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+2026-12-14T15:03,ACE-Music/ACE-Music-V1-Flash,2370,191,Python,2026-12-11,"ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
+2026-12-14T15:03,anomalyco/blood,1813,25,,2026-12-12,"A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
+2026-12-14T15:03,anomalyco/tear,1786,49,TypeScript,2026-12-10,Deterministic simulation and model-based testing. Verify your code.
+2026-12-14T15:03,petergpt/cpp-3d-styles,1633,193,C++,2026-12-11,"Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
+2026-12-14T15:03,facebookresearch/universal-brain,1615,225,Jupyter Notebook,2026-12-09,"Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS"
+2026-12-14T15:03,erkamyaman/sleepytoken,1532,147,Rust,2026-12-08,"Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+2026-12-14T15:03,warpdotdev/open-factory-spec,1314,90,,2026-12-09,"Open Factory Spec is an open, declarative specification for building software factories."
+2026-12-14T15:03,philschmidd/veyra-wallet,1152,4,TypeScript,2026-12-14,"Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signatures, AES-256 encryption, and a privacy-focused architecture."
+2026-12-14T15:03,maobao-ai/banana3-25d-parallax,1144,118,Python,2026-12-09,"Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
+2026-12-14T15:03,mikutyan4/P-Accept,1074,73,Python,2026-12-08,"Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Code"
+2026-12-14T15:03,51bodila/awesome-chatgpt-trading,1043,122,Python,2026-12-11,"Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v"
+2026-12-14T15:03,ShintoKosei/Opusetta,886,73,Kotlin,2026-12-11,LSPosed (API 102) Device Region & Environment Guard Module for Android
+2026-12-14T15:03,huami1314/Facet,878,60,Swift,2026-12-12,"iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)"
+2026-12-14T15:03,erick-hj010/vpngate-auto-sub,864,122,Python,2026-12-09,把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班
+2026-12-14T15:03,bunnymarcus/nano-banana-3-api,803,134,Python,2026-12-08,"🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K."
+2026-12-14T15:03,Jaksenc/icon-design,782,46,Python,2026-12-09,"One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
+2026-12-14T15:03,hejingzhouai/geminidock,768,101,Python,2026-12-12,GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
