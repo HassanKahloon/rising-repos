@@ -799,3 +799,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-16T10:00,xsser/agx,687,77,Python,2026-12-12,"2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI."
 2026-12-16T10:00,vanwayplus/open_solved_jepa,625,119,Python,2026-12-14,
 2026-12-16T10:00,ds-kimi/keytremor,588,50,Python,2026-12-14,"Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses."
+2026-12-16T15:00,walidboulanouar/freefall,17246,3083,Python,2026-12-15,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+2026-12-16T15:00,51bodila/all-uncensored-ai,7144,735,Python,2026-12-10,"Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
+2026-12-16T15:00,RitOnchain/awesome-free-ai-apis,3035,363,Python,2026-12-10,"Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+2026-12-16T15:00,ACE-Music/ACE-Music-V1-Flash,2898,239,Python,2026-12-11,"ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
+2026-12-16T15:00,saadkamal/opensky,2471,364,JavaScript,2026-12-14,"The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
+2026-12-16T15:00,anomalyco/blood,2237,30,,2026-12-12,"A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
+2026-12-16T15:00,petergpt/cpp-3d-styles,2087,269,C++,2026-12-11,"Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
+2026-12-16T15:00,anomalyco/tear,1954,57,TypeScript,2026-12-10,Deterministic simulation and model-based testing. Verify your code.
+2026-12-16T15:00,lostfnm/hotd0g,1865,356,Objective-C,2026-12-11,
+2026-12-16T15:00,future-agi/omega,1427,52,TypeScript,2026-12-10,"Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
+2026-12-16T15:00,51bodila/awesome-chatgpt-trading,1146,138,Python,2026-12-11,"Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v"
+2026-12-16T15:00,huami1314/Facet,1127,77,Swift,2026-12-12,"iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)"
+2026-12-16T15:00,ShintoKosei/Opusetta,1027,92,Kotlin,2026-12-11,LSPosed (API 102) Device Region & Environment Guard Module for Android
+2026-12-16T15:00,zhenbai123/GPT-code-video-skills,1006,127,Python,2026-12-12,GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
+2026-12-16T15:00,cayden970207/nb3-pixel-character-craft,933,106,Python,2026-12-13,Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au
+2026-12-16T15:00,lymvista/DeskDive,916,103,Rust,2026-12-15,"Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+2026-12-16T15:00,seek0999v2/Polaris,863,6,JavaScript,2026-12-10,"Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed."
+2026-12-16T15:00,O2eg/prompt-and-agent-engineering,852,8,Python,2026-12-10,"A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review."
+2026-12-16T15:00,hejingzhouai/geminidock,839,108,Python,2026-12-12,GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
+2026-12-16T15:00,11charts/11charts-app,834,200,,2026-12-12,"Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS."
+2026-12-16T15:00,SamG-Coder/ProcThreeTree,828,121,JavaScript,2026-12-11,
+2026-12-16T15:00,lovisdotio/cloud-lab,817,86,JavaScript,2026-12-12,"Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline."
+2026-12-16T15:00,Exploit-Garbage/Plumb,752,267,Python,2026-12-12,"Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces."
+2026-12-16T15:00,lmdk321321/AI-API-Gateway-Rankings,713,34,HTML,2026-12-11,AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code
+2026-12-16T15:00,xsser/agx,692,78,Python,2026-12-12,"2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI."
