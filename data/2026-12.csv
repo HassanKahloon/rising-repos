@@ -1024,3 +1024,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-19T15:00,naklecha/caramel-2,782,67,Python,2026-12-16,"Caramel-2, a voice model that runs on your MacBook"
 2026-12-19T15:00,IdentityCop/car-negotiation-skill,773,126,,2026-12-15,
 2026-12-19T15:00,the-shop/mitnc,752,17,,2026-12-19,"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+2026-12-19T21:00,walidboulanouar/freefall,33924,5795,Python,2026-12-15,"The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+2026-12-19T21:00,anthropics/rattle,21204,1495,Rust,2026-12-17,
+2026-12-19T21:00,saadkamal/opensky,6211,882,JavaScript,2026-12-14,"The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper."
+2026-12-19T21:00,jonathanmuller/NoModem,5583,624,C,2026-12-17,"LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
+2026-12-19T21:00,azakhary/humanoit,4192,633,JavaScript,2026-12-15,"Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
+2026-12-19T21:00,lymvista/DeskDive,4033,434,Rust,2026-12-15,"Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+2026-12-19T21:00,SirilLM/siri-llm,2261,272,JavaScript,2026-12-16,Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+2026-12-19T21:00,the-shop/mitnc,2052,56,,2026-12-19,"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+2026-12-19T21:00,nexu-io/opentv,1626,345,TypeScript,2026-12-14,"🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo"
+2026-12-19T21:00,stefaniaeth2/uncensored-ai-photo-video-generator,1442,2,,2026-12-18,"Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com"
+2026-12-19T21:00,51bodila/101-percent-of-astra-6.3,1288,66,PowerShell,2026-12-17,"unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install"
+2026-12-19T21:00,Bndrwe/bob,1277,114,Python,2026-12-18,"3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies."
+2026-12-19T21:00,cayden970207/nb3-pixel-character-craft,1253,144,Python,2026-12-13,Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au
+2026-12-19T21:00,emberian/swarmholler,1160,137,Python,2026-12-16,Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.
+2026-12-19T21:00,yushu-ing/MacOverseas,1115,92,Swift,2026-12-16,【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）
+2026-12-19T21:00,web-casa/divemakeup,1053,69,Go,2026-12-17,"Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & "
+2026-12-19T21:00,TiElixir/blender-anything,1046,75,Python,2026-12-16,"Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses."
+2026-12-19T21:00,IA-pour-adultes/ai-best-video-tool,997,0,,2026-12-14,"Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-ho"
+2026-12-19T21:00,MURAD135/AgeBloom,956,0,HTML,2026-12-15,"A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser."
+2026-12-19T21:00,xzx34/PaperDraw,955,55,Python,2026-12-16,"PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
+2026-12-19T21:00,vanwayplus/open_solved_jepa,870,172,Python,2026-12-14,Open 'Solved JEPA'
+2026-12-19T21:00,huizhi-ai/AI-IAM,830,40,Java,2026-12-16,"Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
+2026-12-19T21:00,naklecha/caramel-2,790,67,Python,2026-12-16,"Caramel-2, a voice model that runs on your MacBook"
+2026-12-19T21:00,IdentityCop/car-negotiation-skill,781,127,,2026-12-15,
+2026-12-19T21:00,ds-kimi/keytremor,758,67,Python,2026-12-14,"Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses."
