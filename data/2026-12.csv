@@ -1399,3 +1399,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-24T15:02,nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1,658,1,,2026-12-18,"Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR"
 2026-12-24T15:02,erfanzar/inferrax,640,36,Rust,2026-12-22,Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
 2026-12-24T15:02,TestingSpecialist999/Global-AI-API-Gateway-Rankings,639,28,,2026-12-18,关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude A
+2026-12-24T21:02,the-shop/mitnc,24151,680,,2026-12-19,"MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+2026-12-24T21:02,21ar/open-ui,4259,433,Python,2026-12-21,"A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
+2026-12-24T21:02,Bndrwe/bob,3859,349,Python,2026-12-18,"A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies."
+2026-12-24T21:02,PycKamil/skyfall,2668,173,Swift,2026-12-19,A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
+2026-12-24T21:02,Taichu-AI/ZDTaichu5.1-4B,2521,2,Python,2026-12-18,ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action
+2026-12-24T21:02,khanhduytran0/3uFPSync,2162,368,Python,2026-12-19,"Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps"
+2026-12-24T21:02,cvhris144/uncensored-ai-photo-video-generators,2071,4,,2026-12-24,Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
+2026-12-24T21:02,Sudhendra/pretrain-index,1796,471,TypeScript,2026-12-19,"Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
+2026-12-24T21:02,vunokfertoas/codex-jailbreak,1556,19,Python,2026-12-21,Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。
+2026-12-24T21:02,RitOnchain/opentick,1535,208,HTML,2026-12-19,"Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys."
+2026-12-24T21:02,yetone/alma,1510,276,Go,2026-12-24,"AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+2026-12-24T21:02,khang99kl/ai-pentest,1172,14,Python,2026-12-22,AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
+2026-12-24T21:02,whstudio123/ChipCell,1168,228,C,2026-12-21,A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.
+2026-12-24T21:02,adaptyteam/paywall-expert,1094,67,Python,2026-12-24,"Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+2026-12-24T21:02,qybaihe/skyphone,1092,163,Rust,2026-12-20,Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.
+2026-12-24T21:02,soci-art/3uFPSync-iOS,996,120,Swift,2026-12-19,"移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb"
+2026-12-24T21:02,LEXUGE/robotic,881,296,,2026-12-20,Block known Anthropic source networks
+2026-12-24T21:02,xingrui7878-crypto/LokoSpace-AI-Desktop,877,104,TypeScript,2026-12-22,"LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orc"
+2026-12-24T21:02,Sujalx77/Rustyrar,825,57,Rust,2026-12-20,"Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2"
+2026-12-24T21:02,taehnkim/webxtract,795,58,JavaScript,2026-12-21,99KB ML model for extracting fields from HTML
+2026-12-24T21:02,shellus/phonelink,794,142,Java,2026-12-18,"把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC."
+2026-12-24T21:02,thom-heinrich/piratecontextprotocol,786,23,Python,2026-12-20,"A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil)"
+2026-12-24T21:02,BreadJS/elnino,784,127,JavaScript,2026-12-19,"PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/"
+2026-12-24T21:02,JoasASantos/artex-arsenal-kit,727,300,Python,2026-12-18,"Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux."
+2026-12-24T21:02,binkljinokef/dsh-purge,723,12,Python,2026-12-21,"dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a"
