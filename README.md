@@ -1,15 +1,15 @@
 # Rising GitHub repos
 
-New repositories (created in the last 7 days) ranked by stars, snapshotted a few times a day by [git-autopilot](./.autopilot). Raw data is in [`data/`](./data), 68 snapshots so far.
+New repositories (created in the last 7 days) ranked by stars, snapshotted a few times a day by [git-autopilot](./.autopilot). Raw data is in [`data/`](./data), 69 snapshots so far.
 
-_Last updated: 2026-12-28 12:57 local time_
+_Last updated: 2026-12-28 12:58 local time_
 
 | # | Repo | ★ Stars | Δ 24h | Lang | Description |
 |--:|------|-------:|------:|------|-------------|
 | 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | 10,356 | +1,945 | Rust | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
 | 2 | [yetone/alma](https://github.com/yetone/alma) | 7,632 | +839 | Go | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android |
 | 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 5,558 | +1,249 | C | A code-first film studio written in Blood |
-| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 4,066 | +949 | JavaScript | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file |
+| 4 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 4,069 | +952 | JavaScript | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file |
 | 5 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | 2,613 | +97 |  | 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right  |
 | 6 | [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 2,326 | +1,485 | JavaScript | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
 | 7 | [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 1,959 | +992 | JavaScript | Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services. |
@@ -38,4 +38,4 @@ _Last updated: 2026-12-28 12:57 local time_
 - **LiteLoaderCC/LiteloaderCC**: +1,485 ★
 - **anomalyco/bloodshot**: +1,249 ★
 - **canaone-ca/canada-one**: +992 ★
-- **context-dot-dev/blood-browser**: +949 ★
+- **context-dot-dev/blood-browser**: +952 ★
