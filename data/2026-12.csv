@@ -1799,3 +1799,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-29T10:00,ApexAdmiralSwitch/Lossless-Scaling-Desktop,1000,0,HTML,2026-12-29,"Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
 2026-12-29T10:00,zeeekh35k/deepseek-pojia,960,33,Python,2026-12-23,deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
 2026-12-29T10:00,perfree/deskglaze,907,85,Rust,2026-12-24,
+2026-12-29T15:00,fursonek/smooth,11886,1307,Rust,2026-12-24,"A bar, home panel, Start and window switcher for Windows 11, written in Rust"
+2026-12-29T15:00,yetone/alma,8023,1264,Go,2026-12-24,"AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+2026-12-29T15:00,anomalyco/bloodshot,6738,374,C,2026-12-25,A code-first film studio written in Blood
+2026-12-29T15:00,context-dot-dev/blood-browser,4854,363,JavaScript,2026-12-25,"A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+2026-12-29T15:00,User-fpj/-NSFW-AI-Image-Video-Generator,3487,11,,2026-12-26,"2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right "
+2026-12-29T15:00,LiteLoaderCC/LiteloaderCC,3068,308,JavaScript,2026-12-23,轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
+2026-12-29T15:00,everettjf/PocketNT,2303,152,C++,2026-12-26,"Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+2026-12-29T15:00,andrew-babo/gflow4ai,2061,40,TypeScript,2026-12-29,"GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
+2026-12-29T15:00,zhinea/tinydroid,2052,260,C,2026-12-28,"An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+2026-12-29T15:00,rysana-os/ftlc,2038,129,C++,2026-12-25,FTLC is a C and C++ compiler
+2026-12-29T15:00,canaone-ca/canada-one,1956,6,JavaScript,2026-12-24,"Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services."
+2026-12-29T15:00,brocketdesign/cat-cursor,1630,297,Swift,2026-12-25,"Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
+2026-12-29T15:00,cihataykas/talktofit-3d-exercises,1562,269,Python,2026-12-23,"680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android."
+2026-12-29T15:00,NarYuki/Droidmony,1385,129,Kotlin,2026-12-28,"HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+2026-12-29T15:00,adaptyteam/paywall-expert,1270,77,Python,2026-12-24,"Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+2026-12-29T15:00,imetn/homelab-os,1194,120,Go,2026-12-23,OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways
+2026-12-29T15:00,Symbolia-Assurance/hybrid-cls-v2,1129,108,Python,2026-12-25,Efficient KV-Cache & Fast-Weight Prefill for coding and language
+2026-12-29T15:00,AgentlyLabs/OpenFactory,1119,142,JavaScript,2026-12-24,"The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions."
+2026-12-29T15:00,Revealer-team/Terminus,1119,386,Objective-C,2026-12-25,
+2026-12-29T15:00,ApexAdmiralSwitch/Lossless-Scaling-Desktop,1108,0,HTML,2026-12-29,"Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+2026-12-29T15:00,andrewtdiz/anime-pilot,1071,117,TypeScript,2026-12-26,An anime character built from code in Clay Engine
+2026-12-29T15:00,devzeroo/PacketTriage,1056,28,JavaScript,2026-12-23,"See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, "
+2026-12-29T15:00,zeeekh35k/deepseek-pojia,961,33,Python,2026-12-23,deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
+2026-12-29T15:00,AliSharjeell/BUADive,954,148,Rust,2026-12-25,Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task
+2026-12-29T15:00,constantterm/gln,951,147,Lean,2026-12-29,
