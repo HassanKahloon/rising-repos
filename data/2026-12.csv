@@ -1974,3 +1974,28 @@ timestamp,full_name,stars,forks,language,created_at,description
 2026-12-31T15:00,AffPapa/Kaban,1056,5,Swift,2026-12-30,"Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included."
 2026-12-31T15:00,xraymemory/shrooms.md,1033,39,,2026-12-30,"LOG IN, TURN ON, FREAK OUT"
 2026-12-31T15:00,stlin256/paper-broadside,955,141,JavaScript,2026-12-29,岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry
+2026-12-31T21:00,anomalyco/bloodshot,8514,526,C,2026-12-25,A code-first film studio written in Blood
+2026-12-31T21:00,context-dot-dev/blood-browser,5936,481,JavaScript,2026-12-25,"A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
+2026-12-31T21:00,zhinea/tinydroid,4429,482,Rust,2026-12-28,"An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+2026-12-31T21:00,everettjf/PocketNT,4371,316,C++,2026-12-26,"Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+2026-12-31T21:00,DeadInternetStudios/wet-pixels,3936,229,Python,2026-12-30,"Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
+2026-12-31T21:00,NarYuki/Droidmony,3293,307,Kotlin,2026-12-28,"HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+2026-12-31T21:00,constantterm/gln,2993,621,Lean,2026-12-29,
+2026-12-31T21:00,rysana-os/ftlc,2266,157,C++,2026-12-25,FTLC is a C and C++ compiler
+2026-12-31T21:00,andrew-babo/gflow4ai,2159,66,TypeScript,2026-12-29,"GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
+2026-12-31T21:00,brocketdesign/cat-cursor,1832,327,Swift,2026-12-25,"Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style."
+2026-12-31T21:00,AliSharjeell/BUADive,1451,228,Rust,2026-12-25,Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task
+2026-12-31T21:00,mino-minomushi/NatuPy,1426,130,Python,2026-12-29,自然な乳揺れを、科学する。Natural Breast Motion Physics in Python
+2026-12-31T21:00,colombo-77/Trapman,1368,180,JavaScript,2026-12-28,Endless honeypot maze for AI attack agents
+2026-12-31T21:00,andrewtdiz/anime-pilot,1362,153,TypeScript,2026-12-26,An anime character built from code in Clay Engine
+2026-12-31T21:00,WindySha/WinDroid,1316,78,C++,2026-12-28,"Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."
+2026-12-31T21:00,EddizEge/nobody,1251,211,TypeScript,2026-12-27,"A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans."
+2026-12-31T21:00,Revealer-team/Terminus,1216,400,Objective-C,2026-12-25,
+2026-12-31T21:00,farrashaykar/not-just-x,1173,199,JavaScript,2026-12-28,"Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required."
+2026-12-31T21:00,Spynovastaple/Lossless-Scaling-Desktop,1156,0,HTML,2026-12-30,"Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+2026-12-31T21:00,Symbolia-Assurance/hybrid-cls-v2,1153,110,Python,2026-12-25,Efficient KV-Cache & Fast-Weight Prefill for coding and language
+2026-12-31T21:00,kklemon/gpucc,1151,87,Cuda,2026-12-25,An experimental fully GPU-based C compiler
+2026-12-31T21:00,anomalyco/switchblade,1113,101,C,2026-12-28,"A native keyboard launcher for macOS, Windows, and Linux, written in Blood."
+2026-12-31T21:00,AffPapa/Kaban,1104,7,Swift,2026-12-30,"Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included."
+2026-12-31T21:00,xraymemory/shrooms.md,1080,41,,2026-12-30,"LOG IN, TURN ON, FREAK OUT"
+2026-12-31T21:00,anomalyco/bleed,1062,64,,2026-12-29,"A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
