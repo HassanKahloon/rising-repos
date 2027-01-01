@@ -1,0 +1,26 @@
+timestamp,full_name,stars,forks,language,created_at,description
+2027-01-01T10:00,zhinea/tinydroid,5016,523,Rust,2026-12-28,"An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser."
+2027-01-01T10:00,everettjf/PocketNT,4931,359,C++,2026-12-26,"Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel."
+2027-01-01T10:00,DeadInternetStudios/wet-pixels,4842,253,Python,2026-12-30,"Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
+2027-01-01T10:00,NarYuki/Droidmony,3550,326,Kotlin,2026-12-28,"HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root"
+2027-01-01T10:00,constantterm/gln,3096,638,Lean,2026-12-29,
+2027-01-01T10:00,mino-minomushi/NatuPy,2235,210,Python,2026-12-29,自然な乳揺れを、科学する。Natural Breast Motion Physics in Python
+2027-01-01T10:00,andrew-babo/gflow4ai,2167,68,TypeScript,2026-12-29,"GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
+2027-01-01T10:00,colombo-77/Trapman,1851,250,JavaScript,2026-12-28,Endless honeypot maze for AI attack agents
+2027-01-01T10:00,anomalyco/bleed,1729,98,,2026-12-29,"A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
+2027-01-01T10:00,WindySha/WinDroid,1427,87,C++,2026-12-28,"Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine."
+2027-01-01T10:00,andrewtdiz/anime-pilot,1399,156,TypeScript,2026-12-26,An anime character built from code in Clay Engine
+2027-01-01T10:00,anomalyco/switchblade,1295,106,C,2026-12-28,"A native keyboard launcher for macOS, Windows, and Linux, written in Blood."
+2027-01-01T10:00,EddizEge/nobody,1283,218,TypeScript,2026-12-27,"A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans."
+2027-01-01T10:00,farrashaykar/not-just-x,1197,203,JavaScript,2026-12-28,"Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required."
+2027-01-01T10:00,AffPapa/Kaban,1193,10,Swift,2026-12-30,"Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included."
+2027-01-01T10:00,34306/jinsb,1162,126,Assembly,2026-12-30,a random injection tool for sb and apps
+2027-01-01T10:00,Spynovastaple/Lossless-Scaling-Desktop,1156,0,HTML,2026-12-30,"Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+2027-01-01T10:00,xraymemory/shrooms.md,1131,41,,2026-12-30,"LOG IN, TURN ON, FREAK OUT"
+2027-01-01T10:00,stlin256/paper-broadside,1033,148,JavaScript,2026-12-29,岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry
+2027-01-01T10:00,destacalestari56/wan-motion-review,996,1,,2026-12-31,Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/
+2027-01-01T10:00,Dafenxz0/blooddesk,984,56,C,2026-12-26,"Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS bro"
+2027-01-01T10:00,Ping-2o/lara-f2,947,166,Objective-C,2026-12-26,lara customization toolbox ported to the ANE kernel R/W exploit.
+2027-01-01T10:00,ashhart/HKV,886,92,Python,2026-12-26,HorizonKV
+2027-01-01T10:00,Zefan-Cai/LastKV,866,112,Python,2026-12-30,
+2027-01-01T10:00,indahcajames65/wan-video-cost-comparison,861,3,HTML,2026-12-31,Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second.
